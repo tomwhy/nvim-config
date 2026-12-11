@@ -16,6 +16,7 @@ plugin defaults that this config keeps; everything else is defined in `lua/`.
 | `<leader>Y` | n, x | Yank to system clipboard (`"+y`; takes a motion in normal mode) |
 | `<leader>o` | n | Open oil file explorer on the current file's directory |
 | `` <leader>` `` | n | Toggle floating terminal |
+| `<leader>;` | n | Pick a breadcrumb in the top bar (dropbar) to jump to a symbol |
 
 ## Find — `<leader>f`
 

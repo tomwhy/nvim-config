@@ -29,6 +29,16 @@ return {
 		},
 	},
 	{
+		-- Breadcrumbs in the winbar (file > class > function under the cursor),
+		-- from LSP document symbols, falling back to Treesitter.
+		"Bekaboo/dropbar.nvim",
+		event = { "BufReadPost", "BufNewFile" },
+		opts = {},
+		keys = {
+			{ "<leader>;", function() require("dropbar.api").pick() end, desc = "Pick breadcrumb (dropbar)" },
+		},
+	},
+	{
 		"folke/noice.nvim",
 		event = "VeryLazy",
 		dependencies = { "MunifTanjim/nui.nvim" },
